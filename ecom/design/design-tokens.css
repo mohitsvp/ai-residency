@@ -1,0 +1,109 @@
+/* Everloom design tokens (TODO 0.2). Single source for storefront and admin.
+   Phase 1.2 maps these into Tailwind theme. Contrast ratios: see DESIGN_TOKENS.md */
+:root {
+  /* Brand palette (PRD s11) */
+  --color-offwhite: #F6F1EA;
+  --color-charcoal: #2B2B2B;
+  --color-terracotta: #C46A4A;
+  --color-sage: #9CAF88;
+
+  /* Semantic: surfaces */
+  --color-bg: #F6F1EA;
+  --color-surface: #FFFFFF;
+  --color-surface-muted: #EDE5DA;
+
+  /* Semantic: text */
+  --color-text: #2B2B2B;
+  --color-text-muted: #6B6B6B;
+  --color-text-on-accent: #FFFFFF;
+
+  /* Semantic: accent (AA-safe variants of the brand colors) */
+  --color-accent: #A4502F;          /* terracotta, darkened for text and buttons */
+  --color-accent-hover: #8A4025;
+  --color-accent-brand: #C46A4A;    /* decorative fills, large text, icons only */
+  --color-secondary: #5A6B47;       /* sage, darkened for text */
+  --color-secondary-fill: #9CAF88;  /* badges, chips; use charcoal text on it */
+
+  /* Semantic: borders and focus */
+  --color-border: #E4DCD0;          /* decorative dividers only */
+  --color-border-strong: #8C8478;   /* inputs, controls (3:1 UI contrast) */
+  --color-focus: #A4502F;
+
+  /* Semantic: dark surface (footer). Ratios on #2B2B2B: text 12.6, muted 7.94, accent-light 6.7 */
+  --color-surface-dark: #2B2B2B;
+  --color-text-on-dark: #F6F1EA;
+  --color-text-muted-on-dark: #C9C1B5;
+  --color-accent-on-dark: #E0A58C;
+  --color-focus-on-dark: #F6F1EA;
+
+  /* Semantic: status */
+  --color-error: #B3261E;
+  --color-success: #2F6B3A;
+  --color-warning: #7A5200;
+
+  /* Type */
+  --font-heading: "Playfair Display", Georgia, serif;
+  --font-body: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --text-xs: 0.75rem;    /* 12 */
+  --text-sm: 0.875rem;   /* 14 */
+  --text-base: 1rem;     /* 16, minimum body size */
+  --text-lg: 1.125rem;   /* 18 */
+  --text-xl: 1.25rem;    /* 20 */
+  --text-2xl: 1.5rem;    /* 24 */
+  --text-3xl: 1.875rem;  /* 30 */
+  --text-4xl: 2.25rem;   /* 36 */
+  --text-5xl: 3rem;      /* 48, hero on desktop */
+  --leading-tight: 1.2;
+  --leading-normal: 1.5;
+  --leading-relaxed: 1.65;
+  --weight-regular: 400;
+  --weight-medium: 500;
+  --weight-semibold: 600;
+
+  /* Spacing: 4px base */
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+  --space-5: 1.25rem;
+  --space-6: 1.5rem;
+  --space-8: 2rem;
+  --space-10: 2.5rem;
+  --space-12: 3rem;
+  --space-16: 4rem;
+  --space-24: 6rem;
+
+  /* Radii */
+  --radius-sm: 4px;
+  --radius-md: 8px;
+  --radius-lg: 12px;
+  --radius-full: 9999px;
+
+  /* Shadows (soft, warm) */
+  --shadow-sm: 0 1px 2px rgba(43, 43, 43, 0.08);
+  --shadow-md: 0 4px 12px rgba(43, 43, 43, 0.10);
+  --shadow-lg: 0 12px 32px rgba(43, 43, 43, 0.14);
+
+  /* Focus ring */
+  --focus-ring-width: 2px;
+  --focus-ring-offset: 2px;
+
+  /* Layout */
+  --bp-sm: 360px;   /* design baseline, mobile first */
+  --bp-md: 768px;
+  --bp-lg: 1024px;
+  --bp-xl: 1280px;
+  --container-max: 1280px;
+  --tap-target-min: 44px;
+  --duration-fast: 150ms;
+  --duration-base: 250ms;
+}
+
+:focus-visible {
+  outline: var(--focus-ring-width) solid var(--color-focus);
+  outline-offset: var(--focus-ring-offset);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  :root { --duration-fast: 0ms; --duration-base: 0ms; }
+}
