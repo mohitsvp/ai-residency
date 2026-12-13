@@ -1,0 +1,7 @@
+fastapi
+uvicorn[standard]
+motor
+pydantic-settings
+pydantic[email]
+pwdlib[argon2]
+PyJWT
